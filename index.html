@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shiv Kumar Portfolio</title>
+<meta name="description" content="Portfolio of Shiv Kumar: data analysis, machine learning and AI projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a href="#home" class="logo">SK<span>.</span></a>
+    <nav class="nav-links" id="navLinks" hidden>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="hero-text">
+        <p class="eyebrow">Hi, I'm</p>
+        <h1>Shiv Kumar</h1>
+        <p class="typed-line">I'm a <span id="typed">Data Analyst</span><span class="cursor">|</span></p>
+        <p class="lead">B.Tech CSE (AI &amp; ML) graduate who turns messy data into clear insights with SQL, Python, Power BI and machine learning.</p>
+        <div class="cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact Me</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/sh1vxn" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/shiv-kumar-2741b6286" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="code-window">
+        <div class="code-bar"><span></span><span></span><span></span><em>shiv.py</em></div>
+<pre><code><span class="k">class</span> <span class="f">ShivKumar</span>:
+    role     = <span class="s">"Data Analyst / ML"</span>
+    location = <span class="s">"Delhi, India"</span>
+    stack    = [<span class="s">"SQL"</span>, <span class="s">"Python"</span>,
+                <span class="s">"Power BI"</span>, <span class="s">"XGBoost"</span>,
+                <span class="s">"LangChain"</span>]
+    relocate = <span class="k">True</span>  <span class="c"># ready to relocate</span>
+
+    <span class="k">def</span> <span class="f">work</span>(self, data):
+        <span class="k">return</span> insights(clean(data))</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap">
+      <h2 class="section-title">About Me</h2>
+      <div class="about">
+        <div class="about-text">
+          <p>I'm a <strong>B.Tech graduate in Computer Science Engineering (AI &amp; ML)</strong> from Shri Vishwakarma Skill University, with hands-on internship experience in <strong>data analysis and machine learning</strong>.</p>
+          <p>I enjoy the full journey of data: extracting it with SQL, cleaning it with Pandas, exploring it, building dashboards, and training models that answer real business questions. My projects cover <strong>retail sales forecasting</strong>, <strong>customer churn prediction</strong>, <strong>AI-powered loan risk monitoring</strong> and a <strong>RAG-based document Q&amp;A assistant</strong>.</p>
+          <p>Based in Delhi and <strong>ready to relocate</strong> for the right opportunity.</p>
+        </div>
+        <div class="stats">
+          <div class="card stat"><b>2</b><span>Internships</span></div>
+          <div class="card stat"><b>4</b><span>End-to-end projects</span></div>
+          <div class="card stat"><b>540K</b><span>Invoice lines cleaned in one project</span></div>
+          <div class="card stat"><b>3</b><span>Certifications</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">Skills</h2>
+      <div class="grid-2">
+        <div class="card"><h3>Data Analysis</h3><div class="tags"><span>SQL (MySQL)</span><span>Joins · CTEs · Window Fns</span><span>Python</span><span>Pandas</span><span>NumPy</span><span>Excel</span><span>Google Sheets</span><span>Data Cleaning</span><span>EDA</span><span>KPI Reporting</span></div></div>
+        <div class="card"><h3>Visualization</h3><div class="tags"><span>Power BI</span><span>Plotly</span><span>Matplotlib</span><span>Seaborn</span><span>Streamlit</span></div></div>
+        <div class="card"><h3>Machine Learning &amp; AI</h3><div class="tags"><span>Scikit-learn</span><span>XGBoost</span><span>Prophet</span><span>Regression</span><span>Classification</span><span>Clustering</span><span>PCA</span><span>SHAP</span><span>RAG</span><span>LangChain</span><span>FAISS</span><span>Prompt Engineering</span></div></div>
+        <div class="card"><h3>Tools</h3><div class="tags"><span>Git</span><span>GitHub</span><span>Jupyter</span><span>Google Colab</span><span>FastAPI</span><span>Docker</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <div class="wrap">
+      <h2 class="section-title">Experience</h2>
+      <div class="timeline">
+        <article class="t-item">
+          <div class="t-dot"></div>
+          <div class="card">
+            <div class="t-head"><h3>Data Analyst / Data Science Intern</h3><span class="t-date">Jan 2026 – Jun 2026</span></div>
+            <p class="t-org">Justdev Infotech Pvt. Ltd. · Remote</p>
+            <ul class="bullets">
+              <li>Extracted, combined and cleaned client datasets with SQL and Pandas, handling missing values, duplicates, outliers and inconsistent labels.</li>
+              <li>Performed EDA (distributions, correlations, segment-level trends) and prepared insight reports for stakeholders.</li>
+              <li>Built dashboards in Power BI, Plotly and Matplotlib to communicate KPIs and trends.</li>
+              <li>Developed and compared Logistic/Linear Regression, Random Forest and XGBoost models and documented the findings.</li>
+              <li>Maintained version-controlled code in Git and wrote reusable preprocessing functions.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="t-item">
+          <div class="t-dot"></div>
+          <div class="card">
+            <div class="t-head"><h3>Machine Learning Intern</h3><span class="t-date">Jul 2024 – Aug 2024</span></div>
+            <p class="t-org">YBI Foundation · Remote</p>
+            <ul class="bullets">
+              <li>Segmented unlabelled customer data using K-Means, DBSCAN and Hierarchical Clustering.</li>
+              <li>Evaluated clustering choices with the Elbow method and silhouette score.</li>
+              <li>Applied feature scaling and PCA for dimensionality reduction and 2-D visualisation.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <div class="wrap">
+      <h2 class="section-title">Projects</h2>
+      <div class="grid-2">
+        <article class="card project">
+          <div class="p-top"><span class="label">Finance · AI Agent</span><a href="https://github.com/sh1vxn/Fin-Guard-Analytics" target="_blank" rel="noopener" class="p-link">GitHub ↗</a></div>
+          <h3>Fin-Guard Analytics: AI Loan Risk Monitor</h3>
+          <ul class="bullets">
+            <li>PostgreSQL star-schema warehouse and SQL ETL on synthetic loan data, tracking PAR-30, NPL ratio and default rate.</li>
+            <li>AI agent that detects KPI threshold breaches, runs root-cause SQL queries and sends Slack alerts.</li>
+            <li>Live web dashboard (REST API, 60-second refresh) and automated Excel KPI reports.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>PostgreSQL</span><span>LangChain</span><span>GPT-4</span><span>Chart.js</span></div>
+        </article>
+        <article class="card project">
+          <div class="p-top"><span class="label">Forecasting</span><a href="https://github.com/sh1vxn" target="_blank" rel="noopener" class="p-link">GitHub ↗</a></div>
+          <h3>Retail Sales Analysis, Forecasting &amp; Dashboard</h3>
+          <ul class="bullets">
+            <li>Cleaned the Online Retail dataset (~540K invoice lines): removed cancellations, invalid quantities and missing customer IDs.</li>
+            <li>Analysed weekly sales patterns and seasonality; forecast sales with Prophet.</li>
+            <li>Interactive Plotly dashboard: actual vs forecast, confidence intervals, 1/3/6-month views.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>Pandas</span><span>Prophet</span><span>Plotly</span></div>
+        </article>
+        <article class="card project">
+          <div class="p-top"><span class="label">Classification</span><a href="https://github.com/sh1vxn" target="_blank" rel="noopener" class="p-link">GitHub ↗</a></div>
+          <h3>Customer Churn Prediction &amp; Insights</h3>
+          <ul class="bullets">
+            <li>Feature engineering (tenure buckets, monthly charges, service counts); handled class imbalance with SMOTE.</li>
+            <li>Compared Logistic Regression, Random Forest and XGBoost; tuned the threshold to flag at-risk customers.</li>
+            <li>Explained churn drivers with SHAP; served via FastAPI in Docker with GitHub Actions and Pytest CI.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>SQL</span><span>XGBoost</span><span>SHAP</span><span>FastAPI</span><span>Docker</span></div>
+        </article>
+        <article class="card project">
+          <div class="p-top"><span class="label">GenAI · RAG</span><a href="https://github.com/sh1vxn" target="_blank" rel="noopener" class="p-link">GitHub ↗</a></div>
+          <h3>AWIS: RAG-based Document Q&amp;A Assistant</h3>
+          <ul class="bullets">
+            <li>Retrieval-augmented QA pipeline for PDF/text using chunking, sentence-transformer embeddings and FAISS search.</li>
+            <li>Answers grounded in retrieved content, with source citations.</li>
+            <li>Streamlit chat interface for searching document collections.</li>
+          </ul>
+          <div class="tags"><span>Python</span><span>LangChain</span><span>FAISS</span><span>Hugging Face</span><span>Streamlit</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="wrap">
+      <h2 class="section-title">Education &amp; Certifications</h2>
+      <div class="grid-2">
+        <div class="card">
+          <span class="label">Degree</span>
+          <h3>B.Tech, Computer Science Engineering (AI &amp; ML)</h3>
+          <p class="muted">Shri Vishwakarma Skill University, Haryana</p>
+          <p class="muted">Oct 2022 – Jul 2026</p>
+        </div>
+        <div class="card">
+          <span class="label">Certifications</span>
+          <ul class="cert-list">
+            <li>NSQF Level-4 Certificate in IT &amp; ITES</li>
+            <li>Data Science Certificate (Udemy)</li>
+            <li>NPTEL: Education for Sustainable Development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section alt contact">
+    <div class="wrap">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="contact-lead">I'm looking for Data Analyst / Data Science roles and I'm ready to relocate. If you have an opportunity or just want to say hi, write to me.</p>
+      <div class="email-box">
+        <code id="emailText">shivthakur2877@gmail.com</code>
+        <button class="btn btn-primary" id="copyEmail">Copy Email</button>
+      </div>
+      <div class="contact-links">
+        <a href="https://linkedin.com/in/shiv-kumar-2741b6286" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/sh1vxn" target="_blank" rel="noopener">GitHub ↗</a>
+        <span>Delhi, India · Ready to relocate</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer"><div class="wrap">Designed &amp; built by Shiv Kumar</div></footer>
+<div class="toast" id="toast" role="status">Email copied</div>
+<script src="script.js"></script>
+</body>
+</html>
